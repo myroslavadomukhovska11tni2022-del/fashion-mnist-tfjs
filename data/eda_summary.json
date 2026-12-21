@@ -1,0 +1,49 @@
+{
+  "dataset": "fashion_mnist",
+  "image_shape": [
+    28,
+    28,
+    1
+  ],
+  "num_classes": 10,
+  "class_names": [
+    "T-shirt/top",
+    "Trouser",
+    "Pullover",
+    "Dress",
+    "Coat",
+    "Sandal",
+    "Shirt",
+    "Sneaker",
+    "Bag",
+    "Ankle boot"
+  ],
+  "train_samples": 60000,
+  "test_samples": 10000,
+  "pixel_min": 0,
+  "pixel_max": 255,
+  "train_counts": [
+    6000,
+    6000,
+    6000,
+    6000,
+    6000,
+    6000,
+    6000,
+    6000,
+    6000,
+    6000
+  ],
+  "test_counts": [
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000
+  ]
+}

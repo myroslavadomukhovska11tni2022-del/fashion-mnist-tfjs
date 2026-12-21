@@ -1,0 +1,8 @@
+{
+  "test_loss": 0.27884748578071594,
+  "test_accuracy": 0.9014999866485596,
+  "epochs_trained": 15,
+  "best_val_accuracy": 0.9143333435058594,
+  "keras_model": "fashion_mnist_cnn_final.keras",
+  "saved_model_dir": "saved_model_fashion_cnn"
+}
